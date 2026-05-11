@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TbugsClubStore E-Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="tbugs.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Tbugs<span>Club</span></div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+          <span style="cursor:pointer; position:relative;" onclick="toggleCartMenu()">🛒 <span id="cart-count">0</span></span>
+          <div id="cart-menu" style="display:none; position:absolute; top:70px; right:20px; width:300px; background:#5C3A21; box-shadow:0 10px 30px rgba(0,0,0,0.15); padding:20px; border-radius:15px; z-index:999; max-height:400px; overflow-y:auto;">
+            <h4>Keranjang Belanja</h4>
+            <div id="cart-items">
+              <p>Keranjang masih kosong.</p>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero container">
+    <div class="hero-text">
+      <h1>Tunjukkan Gayamu, Tingkatkan Kelasmu</h1>
+      <p>Beli sebelum kehabisan baju boxy fit dengan desain yang unik dan kualitas bahan yang premium, </p>
+      <a href="#shop" class="btn">Buy Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="baju]/WhatsApp Image 2026-02-12 at 13.41.14.jpeg" alt="Fashion Store">
+      </div>
+    </div>
+  </section>
+
+  <section id="collections" class="categories container">
+    <h2 class="section-title">Top Categories</h2>
+    <div class="category-grid">
+      <div class="category-card"><h3>Men Fashion</h3></div>
+      <div class="category-card"><h3>Women Fashion</h3></div>
+    </div>
+  </section>
+
+  <section id="shop" class="products container">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-slider">
+          <div class="slides">
+        <img src="baju]/bajuku (2).jpeg" class="active" alt="baju">
+          <img src="baju]/bajuku.jpeg" alt="baju">
+        </div>
+         <button class="prev">‹</button>
+    <button class="next">›</button>
+        </div>
+        <div class="product-info">
+          <h3>Two Box Tbugs</h3>
+          <p class="price">Rp225.000</p>
+           <p class="description">Baju dengan bahan premium dan berisi gambar 2 box yang berisi tulisan Tbugs Club</p>
+               <label>Ukuran:</label>
+               <select>
+               <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              </select>
+          <button class="btn" onclick="addToCart(this, 'Two Box Tbugs', 'Rp225.000')">Tambah ke Keranjang</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-slider">
+          <div class="slides">
+        <img src="baju]/bintang.jpeg" class="active" alt="baju">
+          <img src="baju]/bintang (2).jpeg" alt="baju">
+        </div>
+         <button class="prev">‹</button>
+    <button class="next">›</button>
+        </div>
+        <div class="product-info">
+          <h3>Star Tbugs</h3>
+          <p class="price">Rp225.000</p>
+           <p class="description">Desain baju warna hitam dan putih dengan berisi gambar, bintang 5 sesuai dengan kualitas bajunya</p>
+               <label>Ukuran:</label>
+               <select>
+               <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              </select>
+          <button class="btn" onclick="addToCart(this, 'Star Tbugs', 'Rp255.000')">Tambah ke Keranjang</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-slider">
+          <div class="slides">
+        <img src="baju]/biru.jpeg" class="active" alt="baju">
+          <img src="baju]/biru (2).jpeg" alt="baju">
+        </div>
+         <button class="prev">‹</button>
+    <button class="next">›</button>
+        </div>
+        <div class="product-info">
+          <h3>Blue Tbugs</h3>
+          <p class="price">Rp225.000</p>
+           <p class="description">Desain warna hitam dan biru seperti malam yang indah dan laut yang cantik</p>
+               <label>Ukuran:</label>
+               <select>
+               <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              </select>
+          <button class="btn" onclick="addToCart(this, 'Blue Tbugs', 'Rp255.000')">Tambah ke Keranjang</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-slider">
+          <div class="slides">
+        <img src="baju]/future.jpeg" class="active" alt="baju">
+          <img src="baju]/future (2).jpeg" alt="baju">
+        </div>
+         <button class="prev">‹</button>
+    <button class="next">›</button>
+        </div>
+        <div class="product-info">
+          <h3>Future Drip</h3>
+          <p class="price">Rp225.000</p>
+           <p class="description">Baju Putih yang tidak terlalu mencolok dengan gambar yang ada di depan berisikan kata kata</p>
+               <label>Ukuran:</label>
+               <select>
+               <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              </select>
+          <button class="btn" onclick="addToCart(this, 'Future Drip', 'Rp255.000')">Tambah ke Keranjang</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-slider">
+          <div class="slides">
+        <img src="baju]/ijo.jpeg" class="active" alt="baju">
+          <img src="baju]/ijo (2).jpeg" alt="baju">
+        </div>
+         <button class="prev">‹</button>
+    <button class="next">›</button>
+        </div>
+        <div class="product-info">
+          <h3>Green Tbugs</h3>
+          <p class="price">Rp225.000</p>
+           <p class="description">Desain yang berbeda dari yang lain karena perpaduan warna putih dan hijau yang sangat keren</p>
+               <label>Ukuran:</label>
+               <select>
+               <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              </select>
+          <button class="btn" onclick="addToCart(this, 'Green Tbugs', 'Rp255.000')">Tambah ke Keranjang</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-slider">
+          <div class="slides">
+        <img src="baju]/kuning.jpeg" class="active" alt="baju">
+          <img src="baju]/kuning (2).jpeg" alt="baju">
+        </div>
+         <button class="prev">‹</button>
+    <button class="next">›</button>
+        </div>
+        <div class="product-info">
+          <h3>Yellow Dice</h3>
+          <p class="price">Rp225.000</p>
+           <p class="description">Desain baju yang best seller dengan gambar 2 dadu emas yang sangat kelihatan menawan</p>
+               <label>Ukuran:</label>
+               <select>
+               <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              </select>
+          <button class="btn" onclick="addToCart(this, 'Leather Bag', 'Rp255.000')">Tambah ke Keranjang</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container promo">
+    <h2>Exclusive Sale Up To 50% Off</h2>
+    <p>Pembelian Pertama Mendapatkan Diskon</p>
+    <br>
+    <a href="#shop" class="btn">Explore Deals</a>
+  </section>
+
+  <section id="about" class="container" style="padding:80px 0; text-align:center; color:#bba486;">
+    <h2 class="section-title">About TbugsClubStore</h2>
+    <p>Di toko kami Tbugs Club Kami membuat baju baju yang berbahan premium dan harga yang terjangkau</p>
+  </section>
+
+  <section id="contact" class="container" style="padding:80px 0; color:#f5e6d3;">
+    <h2 class="section-title">Contact Us</h2>
+    <form style="max-width:700px; margin:auto; display:flex; flex-direction:column; gap:20px;">
+      <input type="text" placeholder="Nama Anda" required style="padding:15px; border:none; border-radius:10px; font-size:1rem;">
+      <input type="email" placeholder="Email Anda" required style="padding:15px; border:none; border-radius:10px; font-size:1rem;">
+      <textarea placeholder="Pesan Anda" rows="5" required style="padding:15px; border:none; border-radius:10px; font-size:1rem;"></textarea>
+      <button type="submit" class="btn">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>TbugsClubStore</h3>
+          <p>Premium online store modern untuk fashion terbaik.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li>Shop</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>FAQ</li>
+          </ul>
+        </div>
+        <div> 
+          <h4>Customer Service</h4>
+          <ul class="footer-links">
+            <li>Shop</li>
+            <li>Returns</li>
+            <li>Privacy Policy</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2026 TbugsClubStore</p>
+      </div>
+    </div>
+  </footer>
+
+   <script src="tbugs.js"></script>
+</body>
+</html>
